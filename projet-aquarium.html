@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aquarium interactif, Lilou Jouanolou</title>
+  <meta name="claude:search" content="Page de projet du portfolio de Lilou Jouanolou : un aquarium interactif codé en Q5.js, inspiré de Bob l’éponge, avec des poissons, des bulles, un sous-marin pilotable et un mode nuit. Bannière sous-marine, sprites en pixel art, vidéo de l’aquarium.">
+  <meta name="description" content="Un aquarium interactif inspiré de Bob l’éponge, codé en groupe avec Q5.js.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-projet-aquarium">
+
+  <!-- Icônes des réseaux, réutilisées partout avec <use> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 16 16"><path d="M4.943 13.394V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></symbol>
+  </svg>
+
+  <!-- ========== EN-TÊTE ========== -->
+  <header class="entete">
+    <a class="logo" href="index.html"><img src="images/logo-bleu.png" width="222" height="62" alt="Lilou Jouanolou, accueil"></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="projets.html" aria-current="page">Mes projets</a>
+      <a href="contact.html">Me contacter</a>
+      <!-- visibles seulement dans le menu du téléphone -->
+      <a class="tel-seul" href="mentions-legales.html">Mentions légales</a>
+      <ul class="reseaux tel-seul">
+        <li><a href="https://github.com/LilouJ07" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        <li><a href="https://www.instagram.com/lilou_jnl.7/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/lilou-jouanolou-b86249371/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+      </ul>
+    </nav>
+    <ul class="reseaux haut">
+      <li><a href="https://github.com/LilouJ07" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+      <li><a href="https://www.instagram.com/lilou_jnl.7/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/in/lilou-jouanolou-b86249371/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="hero-projet" style="background-image: url('images/projets/aquarium/fond.jpg')">
+      <div class="hero-contenu">
+        <h1>Aquarium interactif</h1>
+        <p>Pour ce projet, nous devions réaliser un aquarium interactif. Nous étions en groupe de trois personnes et nous avons décidé de partir sur une inspiration Bob l’éponge.</p>
+        <p>Il fallait plusieurs fonctionnalités, et certaines contraintes nous étaient imposées : par exemple, un certain nombre de classes, une interaction lorsqu’on cliquait, différents modes, et d’autres encore.</p>
+      </div>
+      <!-- Carrousel : ajoute autant de <li> que tu veux (image ou vidéo). On le fait glisser au doigt ou à la souris -->
+      <ul class="defile" tabindex="0" aria-label="Images et vidéos du projet">
+          <li><img src="images/projets/aquarium/sous-marin.jpg" alt="Sprite du sous-marin en pixel art" draggable="false"></li>
+          <li><img src="images/projets/aquarium/bob.jpg" alt="Animation de Bob l’éponge en pixel art" draggable="false"></li>
+      </ul>
+      <!-- Flèches : projet précédent / suivant (l'ordre est dans la liste ORDRE) -->
+      <a class="fleche-ronde nav-projet prec" href="projet-fetes.html" aria-label="Projet précédent : Comité des fêtes" title="Comité des fêtes"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M29 20H11M17 14l-6 6 6 6"/></svg></a>
+      <a class="fleche-ronde nav-projet suiv" href="projet-cycleup.html" aria-label="Projet suivant : SAE 301 Cycle’Up" title="SAE 301 Cycle’Up"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M11 20h18M23 14l6 6-6 6"/></svg></a>
+    </section>
+
+    <section class="recit">
+      <div>
+        <h2>Projet réalisé en BUT</h2>
+        <p>Pour ce projet, je me suis plutôt occupée du code, et nous avons réalisé plusieurs fonctionnalités. Lorsque l’on clique dans la mer, un poisson apparaît au hasard parmi trois espèces différentes ; des bulles apparaissent aléatoirement dans l’aquarium ; il est possible de piloter un sous-marin avec les flèches directionnelles ; et lorsqu’on clique sur le soleil en maintenant Maj, on passe en mode nuit et des étoiles apparaissent.</p>
+        <p>Les personnages et le sous-marin ont été dessinés en pixel art sur Piskel, puis animés directement dans le code.</p>
+      </div>
+      <video class="visuel-video large" src="videos/aquarium.mp4" poster="videos/aquarium.jpg" aria-label="Vidéo de l’aquarium interactif" controls muted playsinline preload="none"></video>
+    </section>
+
+    <section class="applications">
+      <h2>Applications utilisées</h2>
+      <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="16.200" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="13">q5</text></svg>Q5.js</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>Youtube</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(4 4)"><path d="M1 2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zM1 7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zM1 12a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1z"/></g></svg>Piskel</li>
+      </ul>
+    </section>
+
+    <section class="competences">
+      <h2 class="titre-page">Compétences acquises</h2>
+      <ul>
+        <li><span class="pastille"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1zm1 13.5a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0m2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0M9.5 1a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM9 3.5a.5.5 0 0 0 .5.5h5a.5.5 0 0 0 0-1h-5a.5.5 0 0 0-.5.5M1.5 2A1.5 1.5 0 0 0 0 3.5v7A1.5 1.5 0 0 0 1.5 12H6v2h-.5a.5.5 0 0 0 0 1H7v-4H1.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H7V2z"/></svg></span><p>Progresser en Javascript et apprendre à organiser un programme avec des classes.</p></li>
+        <li><span class="pastille"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.5 6.027a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m-1.5 1.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1m2.5-.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m-1.5 1.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1m-6.5-3h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/><path d="M3.051 3.26a.5.5 0 0 1 .354-.613l1.932-.518a.5.5 0 0 1 .62.39c.655-.079 1.35-.117 2.043-.117.72 0 1.443.041 2.12.126a.5.5 0 0 1 .622-.399l1.932.518a.5.5 0 0 1 .306.729q.211.136.373.297c.408.408.78 1.05 1.095 1.772.32.733.599 1.591.805 2.466s.34 1.78.364 2.606c.024.816-.059 1.602-.328 2.21a1.42 1.42 0 0 1-1.445.83c-.636-.067-1.115-.394-1.513-.773-.245-.232-.496-.526-.739-.808-.126-.148-.25-.292-.368-.423-.728-.804-1.597-1.527-3.224-1.527s-2.496.723-3.224 1.527c-.119.131-.242.275-.368.423-.243.282-.494.575-.739.808-.398.38-.877.706-1.513.773a1.42 1.42 0 0 1-1.445-.83c-.27-.608-.352-1.395-.329-2.21.024-.826.16-1.73.365-2.606.206-.875.486-1.733.805-2.466.315-.722.687-1.364 1.094-1.772a2.3 2.3 0 0 1 .433-.335l-.028-.079zm2.036.412c-.877.185-1.469.443-1.733.708-.276.276-.587.783-.885 1.465a14 14 0 0 0-.748 2.295 12.4 12.4 0 0 0-.339 2.406c-.022.755.062 1.368.243 1.776a.42.42 0 0 0 .426.24c.327-.034.61-.199.929-.502.212-.202.4-.423.615-.674.133-.156.276-.323.44-.504C4.861 9.969 5.978 9.027 8 9.027s3.139.942 3.965 1.855c.164.181.307.348.44.504.214.251.403.472.615.674.318.303.601.468.929.503a.42.42 0 0 0 .426-.241c.18-.408.265-1.02.243-1.776a12.4 12.4 0 0 0-.339-2.406 14 14 0 0 0-.748-2.295c-.298-.682-.61-1.19-.885-1.465-.264-.265-.856-.523-1.733-.708-.85-.179-1.877-.27-2.913-.27s-2.063.091-2.913.27"/></svg></span><p>Gérer les interactions de l’utilisateur : clics, touches du clavier et changement de mode.</p></li>
+        <li><span class="pastille"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zM1 7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zM1 12a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5 0a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1z"/></svg></span><p>Découvrir le pixel art et l’animation de sprites avec Piskel.</p></li>
+        <li><span class="pastille"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></svg></span><p>Travailler à trois sur un même code et se répartir les fonctionnalités.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="pied">
+    <div class="colonnes">
+      <nav aria-label="Explorer">
+        <h2>Explorer</h2>
+        <a href="index.html">Accueil</a>
+        <a href="projets.html">Mes projets</a>
+        <a href="contact.html">Me contacter</a>
+      </nav>
+      <nav aria-label="Informations">
+        <h2>Informations</h2>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </nav>
+      <div class="trouver">
+        <h2>Où me trouver</h2>
+        <ul class="reseaux ronds">
+          <li><a href="https://www.instagram.com/lilou_jnl.7/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/lilou-jouanolou-b86249371/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+          <li><a href="https://github.com/LilouJ07" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bas">
+      <span>PORTFOLIO 2026</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

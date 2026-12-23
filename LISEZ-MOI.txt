@@ -1,0 +1,59 @@
+PORTFOLIO DE LILOU
+
+Ouvre index.html dans ton navigateur : rien à installer.
+
+LES PAGES
+  index.html             accueil
+  projets.html           tous les projets, avec les filtres
+  projet-cycleup.html    SAE 301 (Cycle'Up)
+  projet-scratch.html    SAE 105 (jeu Scratch)
+  projet-3d.html         projets 3D
+  dessins.html           le mur de dessins (clic = agrandir)
+  contact.html           coordonnées + formulaire
+  mentions-legales.html
+
+AJOUTER UNE PAGE PROJET
+1. Duplique projet-cycleup.html et renomme-la (ex : projet-scratch.html).
+2. Change les textes, les images et la liste des applications.
+3. Dans projets.html, sur la carte du projet, remplace
+   <div class="carte-projet"> ... </div>  par  <a class="carte-projet" href="projet-scratch.html"> ... </a>
+   (pour l'instant : Cycle'Up, Scratch, 3D et "Mur de dessin" sont cliquables).
+
+FILTRES DES PROJETS
+Chaque carte a data-cat="..." : but, perso, dev, crea (plusieurs possibles).
+
+AJOUTER UN DESSIN
+Mets l'image dans images/dessins/ et copie une ligne <li> dans dessins.html.
+
+IMAGES À REMPLACER (même nom de fichier)
+  images/fond-projets.jpg                 le dessin derrière "Mes projets"
+
+À COMPLÉTER : cherche "À MODIFIER" dans les fichiers .html
+  lien de l’article Cycle’Up, liens des tutos YouTube (page 3D), projet suivant (dessins).
+
+LE FORMULAIRE DE CONTACT
+Un site sans serveur ne peut pas envoyer de mail tout seul : le bouton
+"Envoyer" ouvre la messagerie du visiteur avec le message déjà écrit.
+Pour un vrai envoi, tu peux utiliser un service gratuit comme Formspree.
+
+POLICES
+Gothicha (titres) : version démo, usage personnel uniquement (fonts/gothicha-licence.txt).
+Elle n'a pas les accents : les lettres accentuées viennent de lilou-titre.woff2.
+Apple Garamond (texte).
+Icônes : Bootstrap Icons (MIT) et Simple Icons (CC0).
+
+LOGOS DES OUTILS
+Ils viennent d'Iconify (icon-sets.iconify.design), téléchargés en SVG dans images/outils/.
+Pour en ajouter un : télécharge le SVG sur Iconify, mets-le dans images/outils/,
+puis ajoute une ligne <li> dans les DEUX listes de la bande "Mes outils" (index.html).
+
+VIDÉOS DES CARROUSELS
+Elles sont dans videos/ (compressées pour le web, sans le son).
+Dans le carrousel d'une page projet, une vidéo s'écrit :
+  <li><video src="videos/ma-video.mp4" poster="videos/ma-video.jpg" aria-label="Description" controls muted playsinline preload="none"></video></li>
+(poster = l'image affichée avant la lecture)
+
+FLÈCHES DES PAGES PROJETS
+Elles mènent au projet précédent / suivant, dans cet ordre :
+Cycle'Up, Scratch, 3D, Mes dessins, puis retour à Cycle'Up.
+Si tu ajoutes une page, mets à jour les liens des flèches des pages voisines.

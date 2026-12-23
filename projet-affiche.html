@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Affiche interactive, Lilou Jouanolou</title>
+  <meta name="claude:search" content="Page de projet du portfolio de Lilou Jouanolou : une affiche interactive contre les violences conjugales, avec la mante religieuse comme symbole. Carrousel des affiches, vidéo de l’animation, lien vers la page Itch.io.">
+  <meta name="description" content="SAÉ 303 : une affiche interactive contre les violences conjugales, codée en Q5.js et publiée sur Itch.io.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-projet-affiche">
+
+  <!-- Icônes des réseaux, réutilisées partout avec <use> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 16 16"><path d="M4.943 13.394V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></symbol>
+  </svg>
+
+  <!-- ========== EN-TÊTE ========== -->
+  <header class="entete">
+    <a class="logo" href="index.html"><img src="images/logo-bleu.png" width="222" height="62" alt="Lilou Jouanolou, accueil"></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="projets.html" aria-current="page">Mes projets</a>
+      <a href="contact.html">Me contacter</a>
+      <!-- visibles seulement dans le menu du téléphone -->
+      <a class="tel-seul" href="mentions-legales.html">Mentions légales</a>
+      <ul class="reseaux tel-seul">
+        <li><a href="https://github.com/LilouJ07" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        <li><a href="https://www.instagram.com/lilou_jnl.7/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/lilou-jouanolou-b86249371/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+      </ul>
+    </nav>
+    <ul class="reseaux haut">
+      <li><a href="https://github.com/LilouJ07" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+      <li><a href="https://www.instagram.com/lilou_jnl.7/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/in/lilou-jouanolou-b86249371/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="hero-projet" style="background-image: url('images/projets/affiche/fond.jpg')">
+      <div class="hero-contenu">
+        <h1>Affiche interactive</h1>
+        <p>Lors de cette SAÉ, nous devions réaliser une affiche interactive, avec un thème libre. C’était un travail en duo, et nous avons choisi de faire une affiche qui dénonce les violences faites aux femmes.</p>
+        <p>Pour ce projet, nous avions le droit d’utiliser l’IA afin de coder notre animation.</p>
+      </div>
+      <!-- Carrousel : ajoute autant de <li> que tu veux (image ou vidéo). On le fait glisser au doigt ou à la souris -->
+      <ul class="defile" tabindex="0" aria-label="Images et vidéos du projet">
+          <li><img src="images/projets/affiche/affiche-1.jpg" alt="Affiche « 64 % de violences psychologiques »" draggable="false"></li>
+          <li><img src="images/projets/affiche/affiche-3.jpg" alt="Affiche « 64 % de violence physique »" draggable="false"></li>
+          <li><img src="images/projets/affiche/affiche-2.jpg" alt="Affiche « Ce n’est pas de l’amour »" draggable="false"></li>
+      </ul>
+      <!-- Flèches : projet précédent / suivant (l'ordre est dans la liste ORDRE) -->
+      <a class="fleche-ronde nav-projet prec" href="projet-riso.html" aria-label="Projet précédent : Carte de vœux en Riso" title="Carte de vœux en Riso"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M29 20H11M17 14l-6 6 6 6"/></svg></a>
+      <a class="fleche-ronde nav-projet suiv" href="projet-logo.html" aria-label="Projet suivant : Logo des Glaçons du 65" title="Logo des Glaçons du 65"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M11 20h18M23 14l6 6-6 6"/></svg></a>
+    </section>
+
+    <section class="recit">
+      <div>
+        <h2>Projet réalisé en BUT</h2>
+        <p>Dans ce projet, nous avons utilisé l’image de la mante religieuse, qui est un symbole de rébellion pour les femmes qui subissent des violences conjugales.</p>
+        <p>Lors de ce projet, j’ai réalisé une partie graphique et j’ai surtout travaillé le code, afin qu’il reste compréhensible et réalisable malgré l’utilisation de l’IA.</p>
+        <p>Lien vers la page Itch.io de notre SAÉ :<br><a class="lien" href="https://lilou-jnl.itch.io/test-sae-303" target="_blank" rel="noopener">Sae303-Mesplede-Jouanolou by Lilou_Jnl</a></p>
+      </div>
+      <video class="visuel-video" src="videos/affiche-interactive.mp4" poster="videos/affiche-interactive.jpg" aria-label="Animation de l’affiche interactive" controls muted playsinline preload="none"></video>
+    </section>
+
+    <section class="applications">
+      <h2>Applications utilisées</h2>
+      <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="16.200" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="13">q5</text></svg>Q5.js</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>Youtube</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="16.200" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="13">Ai</text></svg>Illustrator</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.13 1.338C2.08 1.96.02 4.328 0 4.95v1.03c0 1.303 1.22 2.45 2.325 2.45 1.33 0 2.436-1.102 2.436-2.41 0 1.308 1.07 2.41 2.4 2.41 1.328 0 2.362-1.102 2.362-2.41 0 1.308 1.137 2.41 2.466 2.41h.024c1.33 0 2.466-1.102 2.466-2.41 0 1.308 1.034 2.41 2.363 2.41 1.33 0 2.4-1.102 2.4-2.41 0 1.308 1.106 2.41 2.435 2.41C22.78 8.43 24 7.282 24 5.98V4.95c-.02-.62-2.082-2.99-3.13-3.612-3.253-.114-5.508-.134-8.87-.133-3.362 0-7.945.053-8.87.133zm6.376 6.477a2.74 2.74 0 0 1-.468.602c-.5.49-1.19.795-1.947.795a2.786 2.786 0 0 1-1.95-.795c-.182-.178-.32-.37-.446-.59-.127.222-.303.412-.486.59a2.788 2.788 0 0 1-1.95.795c-.092 0-.187-.025-.264-.052-.107 1.113-.152 2.176-.168 2.95v.005l-.006 1.167c.02 2.334-.23 7.564 1.03 8.85 1.952.454 5.545.662 9.15.663 3.605 0 7.198-.21 9.15-.664 1.26-1.284 1.01-6.514 1.03-8.848l-.006-1.167v-.004c-.016-.775-.06-1.838-.168-2.95-.077.026-.172.052-.263.052a2.788 2.788 0 0 1-1.95-.795c-.184-.178-.36-.368-.486-.59-.127.22-.265.412-.447.59a2.786 2.786 0 0 1-1.95.794c-.76 0-1.446-.303-1.948-.793a2.74 2.74 0 0 1-.468-.602 2.738 2.738 0 0 1-.463.602 2.787 2.787 0 0 1-1.95.794h-.16a2.787 2.787 0 0 1-1.95-.793 2.738 2.738 0 0 1-.464-.602zm-2.004 2.59v.002c.795.002 1.5 0 2.373.953.687-.072 1.406-.108 2.125-.107.72 0 1.438.035 2.125.107.873-.953 1.578-.95 2.372-.953.376 0 1.876 0 2.92 2.934l1.123 4.028c.832 2.995-.266 3.068-1.636 3.07-2.03-.075-3.156-1.55-3.156-3.025-1.124.184-2.436.276-3.748.277-1.312 0-2.624-.093-3.748-.277 0 1.475-1.125 2.95-3.156 3.026-1.37-.004-2.468-.077-1.636-3.072l1.122-4.027c1.045-2.934 2.545-2.934 2.92-2.934zM12 12.714c-.002.002-2.14 1.964-2.523 2.662l1.4-.056v1.22c0 .056.56.033 1.123.007.562.026 1.124.05 1.124-.008v-1.22l1.4.055C14.138 14.677 12 12.713 12 12.713z"/></svg>Itch.io</li>
+      </ul>
+    </section>
+
+    <section class="competences">
+      <h2 class="titre-page">Compétences acquises</h2>
+      <ul>
+        <li><span class="pastille"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1zm1 13.5a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0m2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0M9.5 1a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM9 3.5a.5.5 0 0 0 .5.5h5a.5.5 0 0 0 0-1h-5a.5.5 0 0 0-.5.5M1.5 2A1.5 1.5 0 0 0 0 3.5v7A1.5 1.5 0 0 0 1.5 12H6v2h-.5a.5.5 0 0 0 0 1H7v-4H1.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H7V2z"/></svg></span><p>En apprendre plus sur le codage en Javascript.</p></li>
+        <li><span class="pastille"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m4 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M5.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/><path d="M16 8c0 3.15-1.866 2.585-3.567 2.07C11.42 9.763 10.465 9.473 10 10c-.603.683-.475 1.819-.351 2.92C9.826 14.495 9.996 16 8 16a8 8 0 1 1 8-8m-8 7c.611 0 .654-.171.655-.176.078-.146.124-.464.07-1.119-.014-.168-.037-.37-.061-.591-.052-.464-.112-1.005-.118-1.462-.01-.707.083-1.61.704-2.314.369-.417.845-.578 1.272-.618.404-.038.812.026 1.16.104.343.077.702.186 1.025.284l.028.008c.346.105.658.199.953.266.653.148.904.083.991.024C14.717 9.38 15 9.161 15 8a7 7 0 1 0-7 7"/></svg></span><p>Réaliser des affiches sur Illustrator.</p></li>
+        <li><span class="pastille"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 2.5a1.5 1.5 0 0 1 3 0v11a1.5 1.5 0 0 1-3 0zm-1 .724c-2.067.95-4.539 1.481-7 1.656v6.237a25 25 0 0 1 1.088.085c2.053.204 4.038.668 5.912 1.56zm-8 7.841V4.934c-.68.027-1.399.043-2.008.053A2.02 2.02 0 0 0 0 7v2c0 1.106.896 1.996 1.994 2.009l.496.008a64 64 0 0 1 1.51.048m1.39 1.081q.428.032.85.078l.253 1.69a1 1 0 0 1-.983 1.187h-.548a1 1 0 0 1-.916-.599l-1.314-2.48a66 66 0 0 1 1.692.064q.491.026.966.06"/></svg></span><p>Traiter d’une cause importante et trouver comment faire passer un message fort.</p></li>
+        <li><span class="pastille"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></svg></span><p>Travailler en duo et se répartir le graphisme et le code pour avancer en même temps.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="pied">
+    <div class="colonnes">
+      <nav aria-label="Explorer">
+        <h2>Explorer</h2>
+        <a href="index.html">Accueil</a>
+        <a href="projets.html">Mes projets</a>
+        <a href="contact.html">Me contacter</a>
+      </nav>
+      <nav aria-label="Informations">
+        <h2>Informations</h2>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </nav>
+      <div class="trouver">
+        <h2>Où me trouver</h2>
+        <ul class="reseaux ronds">
+          <li><a href="https://www.instagram.com/lilou_jnl.7/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/lilou-jouanolou-b86249371/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+          <li><a href="https://github.com/LilouJ07" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bas">
+      <span>PORTFOLIO 2026</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
